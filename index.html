@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samagi Tire Center</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+/* HEADER */
+header {
+    background: black;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 3px solid red;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: yellow;
+}
+
+.logo span {
+    color: red;
+}
+
+nav {
+    text-align: center;
+    background: #1a1a1a;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+.hero {
+    padding: 80px 20px;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2') no-repeat center/cover;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: yellow;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.btn {
+    background: red;
+    padding: 12px 25px;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+/* SECTION */
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 20px;
+    border-left: 4px solid red;
+}
+
+/* MAP */
+.map iframe {
+    width: 100%;
+    height: 300px;
+    border: 0;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    text-align: center;
+    padding: 20px;
+    border-top: 3px solid red;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25D366;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    font-size: 22px;
+    text-decoration: none;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="logo">SAMAGI <span>TIRE</span> CENTER</div>
+    <p>Strong Tires. Stronger Service.</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Your Trusted Tire Partner</h1>
+    <p>High-quality tires, repairs, and full tire care services in Anuradhapura</p>
+    <a class="btn" href="tel:0714141252">Call Now</a>
+</section>
+
+<section class="section" id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="card">Tire Sales (All Brands)</div>
+        <div class="card">Puncture Repair</div>
+        <div class="card">Air Filling</div>
+        <div class="card">Battery Charging</div>
+        <div class="card">New Tire Replacement</div>
+        <div class="card">Mobile Service Available</div>
+    </div>
+
+    <h3>Brands We Carry</h3>
+    <p>CEAT, DSI, AMW, TIMSUN, FERENTINO, TOPRO, AOTELI, MRF, RAPID, LOTUS, MAXXIS & more</p>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Deke Kanuwa Junction, Kurunegala Road, Anuradhapura</p>
+    <p>📞 071 414 1252 | 025 223 4974</p>
+    <p>⏰ Open Daily: 7:45 AM – 6:30 PM</p>
+
+    <div class="map">
+        <iframe 
+        src="https://maps.google.com/maps?q=Deke%20Kanuwa%20Junction%20Anuradhapura&t=&z=15&ie=UTF8&iwloc=&output=embed">
+        </iframe>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Samagi Tire Center | All Rights Reserved</p>
+</footer>
+
+<!-- WHATSAPP BUTTON -->
+<a class="whatsapp" href="https://wa.me/94714141252" target="_blank">💬</a>
+
+</body>
+</html>
